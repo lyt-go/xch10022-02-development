@@ -6,6 +6,14 @@
         <p class="page-desc">{{ meta.desc }}</p>
       </div>
       <div class="page-actions">
+        <RouterLink
+          v-if="meta.key === 'restoration_record'"
+          class="btn"
+          data-testid="open-workstation-queue"
+          to="/restoration_record/workstations"
+        >
+          工位受理队列
+        </RouterLink>
         <button class="btn primary" data-testid="open-create" type="button" @click="openCreate">
           登记{{ meta.entity }}
         </button>

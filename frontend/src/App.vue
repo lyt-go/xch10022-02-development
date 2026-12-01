@@ -6,6 +6,9 @@
         <RouterLink v-for="item in navItems" :key="item.path" :to="item.path" class="nav-item">
           {{ item.label }}
         </RouterLink>
+        <RouterLink to="/restoration_record/workstations" class="nav-item nav-sub">
+          修复工位受理队列
+        </RouterLink>
       </nav>
     </aside>
     <main class="app-main">
